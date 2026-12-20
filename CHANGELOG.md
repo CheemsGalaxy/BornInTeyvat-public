@@ -6,6 +6,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Dat
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-20
+
+### Added
+
+- Added Anastasya (12-22, Cryo, Snezhnaya, 5-star) and Danica (04-09, Electro, Snezhnaya, 5-star) from Genshin Impact Version 7.3.
+- Updated `data/characters.json` from 122 to 124 character records.
+
 ## [1.0.0] - 2026-11-06
 
 ### Added

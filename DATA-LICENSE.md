@@ -15,7 +15,7 @@ This document is not legal advice. It records the scope the project owner intend
 
 | File | Dataset | Records |
 |---|---|---:|
-| `data/characters.json` | character records | 122 |
+| `data/characters.json` | character records | 124 |
 | `data/nations.json` | nation records | 8 |
 
 Only those two JSON files are covered. The JSON Schemas, documentation, and every other file in this repository are **not** licensed under CC BY 4.0. In particular, no permission is granted to reuse the Born in Teyvat website source code, React components, TypeScript application logic, CSS, UI, design, routing, configuration, or visual assets. Those remain all rights reserved.
@@ -114,7 +114,7 @@ If you intend to reuse the dataset at scale, or to redistribute it as a standalo
 
 ## 10. Version and irrevocability
 
-This license applies to the dataset published in this repository on 6 November 2026 (122 characters, 8 nations). Later revisions may be published under the same license.
+This license applies to the dataset published in this repository on 20 December 2026 (124 characters, 8 nations). Later revisions may be published under the same license.
 
 CC BY 4.0 grants are irrevocable for material already distributed under it. If the owner later changes the dataset or stops distributing it, the rights you received in the copy you obtained remain valid, provided you comply with the license.
 

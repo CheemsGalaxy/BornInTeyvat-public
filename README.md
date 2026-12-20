@@ -5,7 +5,7 @@ Website: https://borninteyvat.vercel.app/
 
 Có bao giờ bạn mở game và chợt nhận ra mình vừa bỏ lỡ sinh nhật của một nhân vật yêu thích? Born in Teyvat ra đời để chuyện đó không còn xảy ra
 
-Trang web tổng hợp sinh nhật của **122 nhân vật Genshin Impact**, giúp bạn biết hôm nay ai sinh nhật, ai sắp tới trong vài ngày tới, đồng thời tra cứu nhanh theo tháng sinh, nguyên tố, quốc gia hoặc độ hiếm
+Trang web tổng hợp sinh nhật của **124 nhân vật Genshin Impact**, giúp bạn biết hôm nay ai sinh nhật, ai sắp tới trong vài ngày tới, đồng thời tra cứu nhanh theo tháng sinh, nguyên tố, quốc gia hoặc độ hiếm
 
 ## Bạn có thể làm gì?
 
@@ -19,9 +19,9 @@ Trang web tổng hợp sinh nhật của **122 nhân vật Genshin Impact**, gi�
 
 ## Một vài chi tiết được chăm chút
 
-- Danh sách gồm **122 nhân vật**, phủ đủ 12 tháng, 7 nguyên tố và 7 quốc gia cùng Nod-Krai
+- Danh sách gồm **124 nhân vật**, phủ đủ 12 tháng, 7 nguyên tố và 7 quốc gia cùng Nod-Krai
 - **Bennett sinh ngày 29/02** được xử lý riêng: năm thường vẫn hiển thị đúng ngày sinh gốc, nhưng sinh nhật được tính vào 28/02 để bạn không bỏ lỡ
-- **4 ngày trùng sinh nhật** được sắp xếp gọn gàng, không che mất avatar của nhau.
+- **5 ngày trùng sinh nhật** được sắp xếp gọn gàng, không che mất avatar của nhau.
 - **Ngày sinh và cung mệnh** được đối chiếu từ nhiều nguồn trước khi đưa vào trang
 - **Màu sắc theo nguyên tố** giúp mỗi nhân vật có dấu ấn riêng, nhưng vẫn dễ đọc ở cả nền sáng và nền tối
 - **Không cần đăng nhập, không quảng cáo** — mở lên là dùng được
@@ -34,7 +34,7 @@ Trang web tổng hợp sinh nhật của **122 nhân vật Genshin Impact**, gi�
 | Nguyên tố, quốc gia, độ hiếm | API công khai [Yatta / Project Amber](https://gi.yatta.moe/) |
 | Avatar nhân vật | [Enka.Network](https://enka.network/) |
 
-Roster được đối chiếu chéo để hạn chế sai lệch. Sáu nhân vật Snezhnaya ra mắt ở bản 7.0–7.2 — Vodyanitsa, Vesna, Alyosha, Odette, Mitya, Valeriy — có ngày sinh và cung mệnh lấy từ HoYoWiki và Genshin Impact Wiki.
+Roster được đối chiếu chéo để hạn chế sai lệch. Tám nhân vật Snezhnaya ra mắt ở bản 7.0–7.3 — Vodyanitsa, Vesna, Alyosha, Odette, Mitya, Valeriy, Anastasya, Danica — có ngày sinh và cung mệnh lấy từ HoYoWiki và Genshin Impact Wiki.
 
 ## Ghi công
 

@@ -320,6 +320,14 @@
     "rarity": 5
   },
   {
+    "id": "danica",
+    "name": "Danica",
+    "birthday": "04-09",
+    "element": "Electro",
+    "nation": "Snezhnaya",
+    "rarity": 5
+  },
+  {
     "id": "charlotte",
     "name": "Charlotte",
     "birthday": "04-10",
@@ -942,6 +950,14 @@
     "element": "Electro",
     "nation": "Sumeru",
     "rarity": 4
+  },
+  {
+    "id": "anastasya",
+    "name": "Anastasya",
+    "birthday": "12-22",
+    "element": "Cryo",
+    "nation": "Snezhnaya",
+    "rarity": 5
   },
   {
     "id": "gaming",
